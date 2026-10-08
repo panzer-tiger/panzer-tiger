@@ -12,10 +12,6 @@ I'm a new in developer passionate about building things, exploring tech and turn
 - 📱 我的项目主页: https://github.com/panzer-tiger
 - 📫 联系方式: 1871554256@163.com 
 
-## Languages and Library
-java
-
-
 
 
 
