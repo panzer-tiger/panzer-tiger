@@ -17,7 +17,7 @@ I'm a new in developer passionate about building things, exploring tech and turn
 
 ---
 
-![Static Badge](https://img.shields.io/badge/你好-世界-blue)
+![Static Badge](https://img.shields.io/badge/n-b-blue)
 ![Static Badge](https://img.shields.io/badge/github-repo-blue?logo=github)
 
 
